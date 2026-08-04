@@ -49,6 +49,22 @@ rm ~/.claude/.i-have-adhd-always
 
 The hook only fires when the flag file exists, so installing the plugin changes nothing by itself. Honors `$CLAUDE_CONFIG_DIR` if you've moved your config dir. "stop adhd mode" still turns it off for the current session.
 
+#### Per repo
+
+Same flag, inside a project's `.claude/` directory. Turns the mode on for that repo only, whether or not the global flag exists:
+
+```bash
+mkdir -p .claude && touch .claude/.i-have-adhd-always
+```
+
+And the reverse, for one repo where you want your normal style back:
+
+```bash
+mkdir -p .claude && touch .claude/.i-have-adhd-never
+```
+
+`.i-have-adhd-never` wins over both `.i-have-adhd-always` files, so a global always-on user can keep a single repo quiet without touching their global setup. Commit either file to share the setting with the repo's other contributors; `.gitignore` it (or use `.git/info/exclude`) to keep it to yourself.
+
 </details>
 
 <details>
@@ -560,7 +576,8 @@ Exceptions: explain fully when asked to explain. Confirm before destructive acti
 1. **Installed, not invoked.** In Claude Code, nothing happens: `SKILL.md` sets `disable-model-invocation: true`, so the model never sees the skill and never applies the rules on its own. That flag is Claude Code's own; Codex ships with implicit invocation allowed (see the README), and harnesses that implement the open Agent Skills spec load every skill's description at startup and may activate the skill themselves.
 2. **You type `/i-have-adhd`.** Rules on for that session. "stop adhd mode" or "normal mode" turns them off.
 3. **You touch `~/.claude/.i-have-adhd-always`** (Claude Code). A `SessionStart` hook loads the full ruleset from message one, every session.
-4. **You add the always-on snippet above** (other harnesses). Keeps the core rules in your agent's persistent context.
+4. **You touch `.claude/.i-have-adhd-always` in a repo** (Claude Code). Same hook, that repo only. A `.claude/.i-have-adhd-never` in a repo overrides both flags and keeps the mode off there.
+5. **You add the always-on snippet above** (other harnesses). Keeps the core rules in your agent's persistent context.
 
 In Claude Code, no middle ground: if you did not turn it on, it is off.
 

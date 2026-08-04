@@ -30,7 +30,7 @@ claude plugin install i-have-adhd@i-have-adhd
 
 続いて `/i-have-adhd` と入力します。ローカルへのクローンは不要です。Claude Code がリポジトリを取得し、最新の状態に保ちます。
 
-すべてのセッションで使いたい場合は、`touch ~/.claude/.i-have-adhd-always` を実行してください（[INSTALL.md](/INSTALL.md) を参照）。
+すべてのセッションで使いたい場合は、`touch ~/.claude/.i-have-adhd-always` を実行してください。特定のリポジトリだけで使いたい場合は、そのリポジトリで `mkdir -p .claude && touch .claude/.i-have-adhd-always` を実行します（[INSTALL.md](/INSTALL.md) を参照）。
 
 </details>
 

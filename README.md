@@ -30,7 +30,7 @@ claude plugin install i-have-adhd@i-have-adhd
 
 Then type `/i-have-adhd`. No local clone needed: Claude Code fetches the repo and keeps it updated.
 
-Want it on every session? `touch ~/.claude/.i-have-adhd-always` (see [INSTALL.md](./INSTALL.md)).
+Want it on every session? `touch ~/.claude/.i-have-adhd-always`. Just one repo? `mkdir -p .claude && touch .claude/.i-have-adhd-always` there (see [INSTALL.md](./INSTALL.md)).
 
 </details>
 

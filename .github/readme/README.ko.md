@@ -30,7 +30,7 @@ claude plugin install i-have-adhd@i-have-adhd
 
 그런 다음 `/i-have-adhd`를 입력하세요. 로컬에 클론할 필요 없습니다. Claude Code가 저장소를 받아 최신 상태로 유지합니다.
 
-모든 세션에서 항상 활성화하고 싶다면 `touch ~/.claude/.i-have-adhd-always` ([INSTALL.md](/INSTALL.md) 참고).
+모든 세션에서 항상 활성화하고 싶다면 `touch ~/.claude/.i-have-adhd-always`. 특정 저장소에서만 쓰고 싶다면 해당 저장소에서 `mkdir -p .claude && touch .claude/.i-have-adhd-always` ([INSTALL.md](/INSTALL.md) 참고).
 
 </details>
 

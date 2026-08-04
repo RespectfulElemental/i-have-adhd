@@ -30,7 +30,7 @@ claude plugin install i-have-adhd@i-have-adhd
 
 Sau đó gõ `/i-have-adhd`. Không cần clone về máy: Claude Code sẽ tự tải repo và cập nhật.
 
-Bạn muốn tự động bật trong mọi phiên làm việc? Chạy `touch ~/.claude/.i-have-adhd-always` (xem [INSTALL.md](/INSTALL.md)).
+Bạn muốn tự động bật trong mọi phiên làm việc? Chạy `touch ~/.claude/.i-have-adhd-always`. Chỉ muốn bật cho một kho lưu trữ? Chạy `mkdir -p .claude && touch .claude/.i-have-adhd-always` trong kho đó (xem [INSTALL.md](/INSTALL.md)).
 
 </details>
 

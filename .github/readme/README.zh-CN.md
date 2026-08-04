@@ -30,7 +30,7 @@ claude plugin install i-have-adhd@i-have-adhd
 
 然后输入 `/i-have-adhd`。无需在本地克隆：Claude Code 会获取该仓库并保持更新。
 
-想在每次会话中都启用它？运行 `touch ~/.claude/.i-have-adhd-always`（参见 [INSTALL.md](/INSTALL.md)）。
+想在每次会话中都启用它？运行 `touch ~/.claude/.i-have-adhd-always`。只想在某个仓库中启用？在该仓库运行 `mkdir -p .claude && touch .claude/.i-have-adhd-always`（参见 [INSTALL.md](/INSTALL.md)）。
 
 </details>
 

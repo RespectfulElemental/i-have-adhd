@@ -30,7 +30,7 @@ claude plugin install i-have-adhd@i-have-adhd
 
 Depois digite `/i-have-adhd`. Não precisa clonar nada localmente: o Claude Code baixa o repositório e o mantém atualizado.
 
-Quer ativar em toda sessão? `touch ~/.claude/.i-have-adhd-always` (veja o [INSTALL.md](/INSTALL.md)).
+Quer ativar em toda sessão? `touch ~/.claude/.i-have-adhd-always`. Só em um repositório? Rode `mkdir -p .claude && touch .claude/.i-have-adhd-always` nele (veja o [INSTALL.md](/INSTALL.md)).
 
 </details>
 
